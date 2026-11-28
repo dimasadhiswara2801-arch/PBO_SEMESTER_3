@@ -1,4 +1,4 @@
-package pertemuan_2;
+package algoritma.pertemuan_2;
 
 import java.util.Scanner;
 
