@@ -1,4 +1,4 @@
-package algoritma.pertemuan_2;
+package pertemuan_2;
 
 public class rapatkiri {
     public static void main(String[] args) {

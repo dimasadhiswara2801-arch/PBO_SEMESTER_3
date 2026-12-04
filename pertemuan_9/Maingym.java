@@ -1,4 +1,4 @@
-package algoritma.pertemuan_9;
+package pertemuan_9;
 
 import java.time.LocalDate;
 import java.util.Scanner;

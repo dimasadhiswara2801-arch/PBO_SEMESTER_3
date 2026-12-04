@@ -1,4 +1,4 @@
-package algoritma.pertemuan_8;
+package pertemuan_8;
 
 public class Person {
   String nama;

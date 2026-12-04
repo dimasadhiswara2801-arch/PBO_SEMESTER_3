@@ -1,4 +1,4 @@
-package algoritma.pertemuan_5;
+package pertemuan_5;
 
 import java.time.LocalDate;
 

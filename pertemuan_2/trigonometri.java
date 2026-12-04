@@ -1,9 +1,9 @@
-package algoritma.pertemuan_2;
+package pertemuan_2;
 
 import java.util.Scanner;
 
 public class trigonometri {
-     public static void main (String [] args) {
+    public static void main (String [] args) {
         Scanner kbd = new Scanner(System.in); 
         double x, derajat; 
         System.out.print("x = ");
@@ -15,6 +15,8 @@ public class trigonometri {
         double y = x * Math.tan(radian);         
 
         System.out.printf("Tinggi menara = %.2f\n", y); 
+
+        kbd.close();
     }
     
 }

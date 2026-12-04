@@ -1,4 +1,4 @@
-package algoritma.pertemuan_2;
+package pertemuan_2;
 
 import java.util.Scanner;
 
@@ -14,5 +14,7 @@ public class konversisuhu1 {
         reamur = 0.9 * celcius;
 
         System.out.println("Reamur = " + reamur);
+
+        kbd.close();
     }
 }

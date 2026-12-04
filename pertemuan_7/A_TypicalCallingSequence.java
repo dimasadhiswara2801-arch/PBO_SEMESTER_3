@@ -1,4 +1,4 @@
-package algoritma.pertemuan_7;
+package pertemuan_7;
 
 public class A_TypicalCallingSequence {
     static void tampilkanCallStack(String posisi) {

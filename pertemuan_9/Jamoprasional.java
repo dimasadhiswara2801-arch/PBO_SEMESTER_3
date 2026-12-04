@@ -1,4 +1,4 @@
-package algoritma.pertemuan_9;
+package pertemuan_9;
 
 public class Jamoprasional {
     private int buka = 8, tutup = 23;

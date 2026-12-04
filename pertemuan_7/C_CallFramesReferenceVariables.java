@@ -1,4 +1,4 @@
-package algoritma.pertemuan_7;
+package pertemuan_7;
 
 public class C_CallFramesReferenceVariables {
     static void tampilkanCallStack(String posisi) {
