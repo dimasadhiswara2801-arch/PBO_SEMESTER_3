@@ -1,6 +1,5 @@
 package pertemuan_10;
 
-/** Hewan yang kebiasaannya BERENANG (contoh: ikan koi). */
 public class Berenang extends Hewan {
     protected int jarakRenang;   // protected
 
@@ -13,8 +12,6 @@ public class Berenang extends Hewan {
     protected String berenang() {
         return meter(jarakRenang);
     }
-
-    // berjalan() & terbang() tidak di-override -> pakai default "tidak bisa"
 
     @Override
     protected String habitat() {
@@ -30,6 +27,5 @@ public class Berenang extends Hewan {
     protected String berkembangBiak() {
         return "Bertelur ";
     }
-
 
 }

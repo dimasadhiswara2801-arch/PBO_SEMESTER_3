@@ -1,9 +1,8 @@
 package pertemuan_10;
 
-/** Hewan yang kebiasaannya TERBANG (contoh: burung kenari). */
 public class Terbang extends Hewan {
-    protected int tinggiTerbang;   // protected: bisa dipakai subclass
-    private int jarakJalan;        // private: khusus Terbang
+    protected int tinggiTerbang;   
+    private int jarakJalan;        
 
     public Terbang(String nama, String jenis, int tinggiTerbang, int jarakJalan) {
         super(nama, jenis);
@@ -21,8 +20,6 @@ public class Terbang extends Hewan {
         return meter(jarakJalan);
     }
 
-    // berenang() tidak di-override -> pakai default "tidak bisa"
-
     @Override
     protected String habitat() {
         return "Udara dan Darat";
@@ -37,6 +34,5 @@ public class Terbang extends Hewan {
     protected String berkembangBiak() {
         return "Bertelur ";
     }
-
 
 }

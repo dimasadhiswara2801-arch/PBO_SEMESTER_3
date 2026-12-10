@@ -1,8 +1,7 @@
 package pertemuan_10;
 
-/** Hewan yang kebiasaannya BERJALAN (contoh: kucing). */
 public class Berjalan extends Hewan {
-    private int jarakJalan;   // private: khusus Berjalan
+    private int jarakJalan;   
 
     public Berjalan(String nama, String jenis, int jarakJalan) {
         super(nama, jenis);
@@ -13,8 +12,6 @@ public class Berjalan extends Hewan {
     protected String berjalan() {
         return meter(jarakJalan);
     }
-
-    // terbang() & berenang() tidak di-override -> pakai default "tidak bisa"
 
     @Override
     protected String habitat() {

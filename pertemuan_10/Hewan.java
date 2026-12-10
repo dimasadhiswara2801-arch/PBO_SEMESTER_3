@@ -1,14 +1,8 @@
 package pertemuan_10;
 
-/**
- * Superclass: induk semua hewan.
- * - private   : hanya bisa diakses di class ini
- * - protected : bisa diakses class ini + subclass + package yang sama
- * - public    : bisa diakses dari mana saja
- */
 public abstract class Hewan {
-    private String nama;     // private: subclass harus lewat getNama()
-    private String jenis;    // private: Mamalia / Burung / Ikan
+    private String nama;     
+    private String jenis;   
 
     public Hewan(String nama, String jenis) {
         this.nama = nama;
@@ -33,7 +27,6 @@ public abstract class Hewan {
         return jarak > 0 ? jarak + " meter" : "tidak bisa";
     }
 
-    // ===== 3 KEBIASAAN (default: tidak bisa) -> di-OVERRIDE oleh subclass =====
     protected String berjalan() {
         return "tidak bisa";
     }
@@ -50,14 +43,14 @@ public abstract class Hewan {
     protected abstract String habitat();
     protected abstract int jumlahKaki();
     protected abstract String berkembangBiak();
-    
+
     // Menampilkan data hewan dengan rapi
     protected void tampilkan() {
         cetak("Nama", nama);
         cetak("Habitat", habitat());
         cetak("Jenis", jenis);
         cetak("Jumlah kaki", String.valueOf(jumlahKaki()));
-        
+
         System.out.println(nama + " bergerak dengan cara:");
         System.out.println("  Terbang  : " + terbang());
         System.out.println("  Berjalan : " + berjalan());
