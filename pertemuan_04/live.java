@@ -1,0 +1,78 @@
+package pertemuan_4;
+import java.util.Scanner;
+public class live {
+    static final int TARIF = 25000;
+
+    static double hitungHarian (int hari){
+        double total = TARIF*hari;
+        if(hari >=5) total*=0.9;
+        return Math.round(total);
+    }
+
+    static int hitungMember(int paket){
+    int harga;
+
+    switch (paket){ 
+        case 1: harga = 150000; break;
+        case 2: harga = 400000; break;
+        case 3: harga = 1400000; break;
+        default: return 0;
+    }
+
+    return (int) (harga * 0.8);
+
+    }
+
+    static void cetakStruk (String Nama, String layanan, double total){
+        System.out.println("\n======STRUK GYM======");
+        System.out.println("Nama : " + Nama );
+        System.out.println("layanan : " + layanan);
+        System.out.printf("Total :Rp%,.0f",total);
+
+    }
+
+    public static void main(String[]args){
+        Scanner kbd = new Scanner(System.in);
+        int pilihan;
+
+        do{
+            System.out.println("\n 1.Harian ");
+            System.out.println(" 2. Member");
+            System.out.println(" 0. keluar ");
+            System.out.print("pilih : ");
+            pilihan = kbd.nextInt();
+            kbd.nextLine();
+
+            switch (pilihan){
+
+                case 1:
+                System.out.print("nama :");
+                String nama1 = kbd.nextLine();
+                System.out.print("Jumlah hari : ");
+                int hari = kbd.nextInt();
+                kbd.nextLine();
+                cetakStruk(nama1,hari + "hari", hitungHarian(hari));
+                break;
+
+                case 2:
+                System.out.print("nama :");
+                String nama2 = kbd.nextLine();
+                System.out.print("paket (1/2/3/):");
+                int member = kbd.nextInt();
+                cetakStruk(nama2,member + "paket", hitungMember(member));
+                break;
+
+                case 0:
+                    System.out.println("Terima kasih");
+                default:
+                    System.out.println("pilihan salah");
+
+
+
+            }
+        }while (pilihan !=0);
+        
+        kbd.close();
+                    
+    }
+}
