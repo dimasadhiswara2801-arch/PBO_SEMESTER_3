@@ -1,4 +1,4 @@
-package pertemuan_9;
+package pertemuan_09;
 
 public class Paketharian extends Jamoprasional {
 

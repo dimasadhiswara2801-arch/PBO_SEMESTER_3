@@ -1,4 +1,4 @@
-package pertemuan_5;
+package pertemuan_05;
 
 import java.time.LocalDate;
 

@@ -1,4 +1,4 @@
-package pertemuan_4;
+package pertemuan_04;
 import java.util.Scanner;
 public class latihan {
     static final int tarif_harian =25000;

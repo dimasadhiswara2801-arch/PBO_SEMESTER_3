@@ -1,4 +1,4 @@
-package pertemuan_4;
+package pertemuan_04;
 import java.util.Scanner;
 public class live {
     static final int TARIF = 25000;

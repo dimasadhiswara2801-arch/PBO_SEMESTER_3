@@ -1,4 +1,4 @@
-package pertemuan_2;
+package pertemuan_02;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package pertemuan_9;
+package pertemuan_09;
 
 import java.time.LocalDate;
 import java.util.Scanner;
