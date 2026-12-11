@@ -28,6 +28,15 @@ C
 D
 E
 ```
+###### Alasan
+
+- Array angka hanya punya 3 elemen dengan indeks valid 0, 1, dan 2. Mengakses angka[3] melebihi batas array.
+- Program mencetak "A" lebih dulu, karena baris itu dieksekusi sebelum error terjadi.
+- Saat angka[3] diakses, Java melempar ArrayIndexOutOfBoundsException. Eksekusi di dalam blok try langsung berhenti saat itu juga, sehingga System.out.println("B") dilewati.
+- Alur loncat ke blok catch yang cocok dengan tipe exception tersebut, lalu mencetak "C".
+- Blok finally selalu dieksekusi, terjadi exception atau tidak, jadi "D" tercetak.
+- Exception sudah ditangani oleh catch, jadi program berlanjut normal ke baris setelah try-catch-finally dan mencetak "E".
+
 ---
 ## Soal 2 — Identifikasi Jenis Exception
 Sebutkan nama class Exception di Java yang akan muncul pada masing-masing potongan kode berikut:
@@ -46,6 +55,7 @@ Sebutkan nama class Exception di Java yang akan muncul pada masing-masing potong
 
 ---
 ## Soal 3 — Cari dan Perbaiki Bug (Debugging)
+---
 Kode di bawah ini bermaksud meminta input umur berupa angka secara berulang sampai valid. Namun terdapat 2 kesalahan pada kode tersebut. Temukan keduanya, jelaskan penyebabnya, lalu tulis versi perbaikannya.
 
 ### Belum di perbaiki
@@ -99,9 +109,11 @@ while (true) {
 Masukkan umur: 20
 Umur: 20
 ```
+
 ---
 
 ## Soal 4 — Penggunaan throw dan throws
+---
 Buatlah sebuah method public static void tarikSaldo(int saldo, int jumlah) throws Exception dengan ketentuan:
 
 - Jika jumlah <= 0, lempar exception dengan pesan "Jumlah penarikan harus lebih dari 0".
@@ -138,8 +150,10 @@ public class soal4 {
 ```java
 Error: Saldo tidak mencukupi
 ```
+##### Alasan
 ---
 ## Soal 5 — Praktik Ngoding (Multi-catch + Loop + finally)
+---
 Buat program Java sederhana yang meminta user memasukkan dua bilangan bulat a dan b melalui Scanner, lalu menampilkan hasil pembagian a / b. Ketentuan:
 
 1. Tangani jika user memasukkan bukan angka (InputMismatchException).
@@ -183,7 +197,12 @@ public class soal5 {
 }
 ```
 #### Output 
-
+```java
+Masukkan bilangan a: 8
+Masukkan bilangan b: 3
+Hasil 8 / 3 = 2
+--- Proses pengecekan selesai ---
+```
 
 
 
